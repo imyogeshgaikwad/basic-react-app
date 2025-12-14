@@ -1,18 +1,14 @@
 import './App.css'
 import Title from  "./Title.jsx"
+import Product from './product.jsx'
+import ProductTab from "./ProductTab.jsx"
 
-
-function Description (){
-  return<p>This is my description for title</p>
-}
 
 function App() {
 return (
-<div>
-  <Title/>
-  <Description/>
-  <Description/>
-  </div>
+
+<ProductTab/>
+
   )
 }
 
